@@ -1,0 +1,19 @@
+# OCR Engines
+pytesseract
+easyocr
+
+# Information Extraction
+transformers
+torch
+spacy
+
+# Image Processing & PDF Handling
+opencv-python-headless
+Pillow
+pdf2image
+
+# For tabular data extraction
+camelot-py[cv]
+
+# For progress bars and CLI
+tqdm
